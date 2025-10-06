@@ -5,8 +5,7 @@
   "main": "index.js",
   "scripts": {
     "format": "prettier --write .",
-    "lint": "prettier --check .",
-    "test": "npm run lint && brittle test.js"
+    "test": "prettier --check . && npm run lint && brittle test.js"
   },
   "devDependencies": {
     "brittle": "^3.3.0",
