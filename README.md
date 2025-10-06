@@ -11,7 +11,7 @@ but will never say `true` when something should be `false`
 
 ## Usage
 
-``` js
+```js
 const isValidVariable = require('is-valid-variable')
 
 console.log(isValidVariable('const')) // false

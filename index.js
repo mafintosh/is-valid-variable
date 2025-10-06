@@ -1,6 +1,6 @@
 module.exports = isValidExport
 
-function isValidExport (name) {
+function isValidExport(name) {
   switch (name) {
     case 'break':
     case 'case':
